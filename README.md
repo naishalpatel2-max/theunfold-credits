@@ -5,4 +5,3 @@ Every video shows its number ("VIDEO #N") in the first seconds: find that number
 
 | # | Date | Video | Credits |
 |---|---|---|---|
-| #11 | 2026-12-27 | Will Australia Slide Into Recession in 2027? | [credits](011-will_australia_slide_into_recession_in_2027.md) |
