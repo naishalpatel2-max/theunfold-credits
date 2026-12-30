@@ -19,7 +19,6 @@ Every real photo and video clip used in this documentary, with its author and li
 | [Australian outback Rémi Camus top of Petermann Range.jpg](https://commons.wikimedia.org/wiki/File:Australian_outback_Rémi_Camus_top_of_Petermann_Range.jpg) | Valentin Lam | CC BY-SA 4.0 |
 | [Beside Stuart Highway looking westward.jpg](https://commons.wikimedia.org/wiki/File:Beside_Stuart_Highway_looking_westward.jpg) | JoeHard | CC BY-SA 4.0 |
 | [Blue Mountains National Park (AU), Jamison Valley -- 2019 -- 1874.jpg](https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Jamison_Valley_--_2019_--_1874.jpg) | Dietmar Rabich | CC BY-SA 4.0 |
-| [Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1946.jpg](https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_1946.jpg) | Dietmar Rabich | CC BY-SA 4.0 |
 | [Crossing of Blue Mountains, 1880.jpg](https://commons.wikimedia.org/wiki/File:Crossing_of_Blue_Mountains,_1880.jpg) | M. Emile Ulm | Public domain |
 | [Kati Thanda–Lake Eyre Fills in South Australia (CIRA 2025-06-19 - nolabels).webm](https://commons.wikimedia.org/wiki/File:Kati_Thanda–Lake_Eyre_Fills_in_South_Australia_(CIRA_2025-06-19_-_nolabels).webm) | JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS | Public domain |
 | [Looking towards Parramatta aerial.jpg](https://commons.wikimedia.org/wiki/File:Looking_towards_Parramatta_aerial.jpg) | Beau Giles | CC BY 2.0 |
@@ -28,19 +27,31 @@ Every real photo and video clip used in this documentary, with its author and li
 | [Mown edges of Stuart Highway.jpg](https://commons.wikimedia.org/wiki/File:Mown_edges_of_Stuart_Highway.jpg) | Margaret Donald | CC BY-SA 2.0 |
 | [Oodnadatta in outback South Australia -- panorama view, 1947.jpg](https://commons.wikimedia.org/wiki/File:Oodnadatta_in_outback_South_Australia_--_panorama_view,_1947.jpg) | Unknown authorUnknown author | Public domain |
 | [Pemulwuy Aerial Photo.jpg](https://commons.wikimedia.org/wiki/File:Pemulwuy_Aerial_Photo.jpg) | Mark Merton | CC BY-SA 4.0 |
+| [Pixabay video 104408 (red rock desert drone)](https://pixabay.com/videos/id-104408/) | athuljsep | Pixabay Content License |
+| [Pixabay video 110248 (australia beach coast aerial)](https://pixabay.com/videos/id-110248/) | urban24 | Pixabay Content License |
+| [Pixabay video 110619 (dry outback landscape)](https://pixabay.com/videos/id-110619/) | juwelfahim480 | Pixabay Content License |
 | [Pixabay video 110736 (sydney traffic aerial)](https://pixabay.com/videos/id-110736/) | JosephSenior | Pixabay Content License |
-| [Pixabay video 128114 (cracked dry earth drought)](https://pixabay.com/videos/id-128114/) | antonlukin | Pixabay Content License |
+| [Pixabay video 128114 (drought cracked earth)](https://pixabay.com/videos/id-128114/) | antonlukin | Pixabay Content License |
 | [Pixabay video 135765 (flood water aerial river)](https://pixabay.com/videos/id-135765/) | TravelingOnTheGoYoutubeCh | Pixabay Content License |
 | [Pixabay video 13596 (car driving country road aerial)](https://pixabay.com/videos/id-13596/) | KaiMiano | Pixabay Content License |
-| [Pixabay video 189392 (red sand dunes drone)](https://pixabay.com/videos/id-189392/) | HieuNghiaMini | Pixabay Content License |
-| [Pixabay video 217279 (road train truck outback)](https://pixabay.com/videos/id-217279/) | LadislavBur | Pixabay Content License |
+| [Pixabay video 154950 (building construction workers)](https://pixabay.com/videos/id-154950/) | AlexKopeykin | Pixabay Content License |
+| [Pixabay video 160472 (blue mountains valley clouds)](https://pixabay.com/videos/id-160472/) | aegruia | Pixabay Content License |
+| [Pixabay video 168983 (cracked dry earth drought)](https://pixabay.com/videos/id-168983/) | AttilaPergel | Pixabay Content License |
+| [Pixabay video 180892 (farm tractor harvest)](https://pixabay.com/videos/id-180892/) | xat-ch | Pixabay Content License |
+| [Pixabay video 199486 (outback dirt road dust)](https://pixabay.com/videos/id-199486/) | LadislavBur | Pixabay Content License |
+| [Pixabay video 207717 (sydney city traffic night)](https://pixabay.com/videos/id-207717/) | sangphotography | Pixabay Content License |
 | [Pixabay video 27199 (suburb houses aerial)](https://pixabay.com/videos/id-27199/) | NewLayer | Pixabay Content License |
 | [Pixabay video 275593 (desert drone australia)](https://pixabay.com/videos/id-275593/) | Ian5152 | Pixabay Content License |
-| [Pixabay video 318341 (australian outback landscape drone)](https://pixabay.com/videos/id-318341/) | Ian5152 | Pixabay Content License |
+| [Pixabay video 318341 (outback road australia)](https://pixabay.com/videos/id-318341/) | Ian5152 | Pixabay Content License |
+| [Pixabay video 371741 (salt lake aerial drone)](https://pixabay.com/videos/id-371741/) | Ian5152 | Pixabay Content License |
+| [Pixabay video 398137 (blue mountains australia)](https://pixabay.com/videos/id-398137/) | u_df1t3f8la3 | Pixabay Content License |
 | [Pixabay video 50044 (house construction site crane)](https://pixabay.com/videos/id-50044/) | mariancroitoru | Pixabay Content License |
+| [Pixabay video 61193 (new housing estate aerial)](https://pixabay.com/videos/id-61193/) | Train_Video | Pixabay Content License |
 | [Pixabay video 82693 (wheat field drone)](https://pixabay.com/videos/id-82693/) | orko46 | Pixabay Content License |
 | [Pixabay video 87028 (desert road car driving)](https://pixabay.com/videos/id-87028/) | DesignwithRiyas | Pixabay Content License |
+| [Pixabay video 88207 (three sisters blue mountains)](https://pixabay.com/videos/id-88207/) | YakupIpek | Pixabay Content License |
 | [Pixabay video 89769 (dry river bed)](https://pixabay.com/videos/id-89769/) | Amirirani | Pixabay Content License |
+| [Road train (19754667713).jpg](https://commons.wikimedia.org/wiki/File:Road_train_(19754667713).jpg) | David Elliott from UK | CC BY 2.0 |
 | [Road train in Marla, South Australia.jpg](https://commons.wikimedia.org/wiki/File:Road_train_in_Marla,_South_Australia.jpg) | Caroline Jones | CC0 |
 | [Road trains pass through Hughenden, QLD, Australia 01.jpg](https://commons.wikimedia.org/wiki/File:Road_trains_pass_through_Hughenden,_QLD,_Australia_01.jpg) | Ridiculopathy | CC0 |
 | [Simpson DSC02926 SA (38195702016).jpg](https://commons.wikimedia.org/wiki/File:Simpson_DSC02926_SA_(38195702016).jpg) | Ian Cochrane from Melbourne, Australia | CC BY 2.0 |
