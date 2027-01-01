@@ -1,6 +1,6 @@
 # Video #13: Can AI Let Us Talk to Animals by 2030?
 
-The Unfold
+The Unfold · [Watch on YouTube](https://youtu.be/YMMiE_S_X10)
 
 Every real photo and video clip used in this documentary, with its author and licence. Sources for the facts are in the YouTube description.
 
@@ -72,4 +72,5 @@ Every real photo and video clip used in this documentary, with its author and li
 **Also used**
 
 - 3D maps (where shown): AWS Terrain Tiles (Mapzen); imagery NASA Blue Marble Next Generation (NASA GIBS, public domain) and/or Sentinel-2 cloudless 2016 by EOX (CC BY 4.0, contains modified Copernicus Sentinel data).
-- Graphics and music are original. Narration uses an AI voice.
+- Music: "Elegy" by Wayne Jones (YouTube Audio Library).
+- Graphics are original. A few pet clips are representative stock footage from Pixabay (Pixabay Content License), labelled on screen. Narration uses an AI voice.
